@@ -1,0 +1,6 @@
+{
+  "name": "Simple To-Do List",
+  "description": "A clean, minimal To-Do list app with an Express backend and React frontend. Features in-memory storage, full API routing, and plain CSS styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
